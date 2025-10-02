@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "password": "$2a$10$c.UPXhS0GqD8pW34NhUtqedGHpixOQkG5eBTs3crvSvn9/KbJkPHm",
+    "role": "admin",
+    "name": "مدير النظام"
+  },
+  {
+    "id": 2,
+    "username": "viewer1",
+    "password": "$2a$10$jL.K80PvmTuHYFADeqRS4.oRouxu6njKDBuAgpAHoc2l.daqlLnIq",
+    "role": "viewer",
+    "name": "مستخدم مشاهدة 1"
+  },
+  {
+    "id": 3,
+    "username": "viewer2",
+    "password": "$2a$10$TZUWmjoGv6FhDn7/nf4C6.VSHg91rHzCNJ3hvqTHw4rDuHn.yAir.",
+    "role": "viewer",
+    "name": "مستخدم مشاهدة 2"
+  },
+  {
+    "id": 4,
+    "username": "sales",
+    "password": "$2a$10$AJeWyyClZ0Fx467ObXfHsuP7buz8PoDHpETCyAGuZAV2f.cmTojcW",
+    "role": "viewer",
+    "name": "قسم المبيعات"
+  },
+  {
+    "id": 5,
+    "username": "ahmed",
+    "password": "$2a$10$xAcdOLkiZZUBmtBKgzhZ5On8oQ7ailv1zkc9ZVhiJzoFY7dFOgtxi",
+    "name": "احمد علام",
+    "role": "viewer",
+    "createdAt": "2025-09-29T13:20:34.074Z"
+  }
+]

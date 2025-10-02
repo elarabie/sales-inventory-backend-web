@@ -1,0 +1,2282 @@
+{
+  "invoices": [
+    {
+      "Invoice_No": "1",
+      "Invoice_Date": "15/09/2025",
+      "Customer_Name": "أحمد مجاهد",
+      "Discount": 8
+    },
+    {
+      "Invoice_No": "2",
+      "Invoice_Date": "18/09/2025",
+      "Customer_Name": "محمد رجب",
+      "Discount": 5
+    },
+    {
+      "Invoice_No": "3",
+      "Invoice_Date": "18/09/2025",
+      "Customer_Name": "عمرو الوكيل",
+      "Discount": 5
+    },
+    {
+      "Invoice_No": "4",
+      "Invoice_Date": "23/09/2025",
+      "Customer_Name": "عمرو الوكيل",
+      "Discount": 5
+    },
+    {
+      "Invoice_No": "5",
+      "Invoice_Date": "23/09/2025",
+      "Customer_Name": "أحمد علام",
+      "Discount": 5
+    },
+    {
+      "Invoice_No": "6",
+      "Invoice_Date": "23/09/2025",
+      "Customer_Name": "محمود فوزى",
+      "Discount": 5
+    },
+    {
+      "Invoice_No": "7",
+      "Invoice_Date": "25/09/2025",
+      "Customer_Name": "عمرو الوكيل",
+      "Discount": 5
+    },
+    {
+      "Invoice_No": "8",
+      "Invoice_Date": "26/09/2025",
+      "Customer_Name": "حسين درويش",
+      "Discount": 5
+    },
+    {
+      "Invoice_No": "9",
+      "Invoice_Date": "26/09/2025",
+      "Customer_Name": "حسين درويش",
+      "Discount": 5
+    }
+  ],
+  "invoiceItems": [
+    {
+      "Invoice_No": "1",
+      "Item_Name": "إم جي 6  2017",
+      "Quantity": 10,
+      "Unit_Price": 1464
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "شيفروليه أفيو  2003",
+      "Quantity": 10,
+      "Unit_Price": 1464
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "شيفروليه أفيو  2005",
+      "Quantity": 5,
+      "Unit_Price": 1207.8
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "شيفروليه أفيو  2006",
+      "Quantity": 15,
+      "Unit_Price": 1679.025
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "تويوتا أفانزا MPV  2004",
+      "Quantity": 10,
+      "Unit_Price": 1134.6
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "رينو لوجان 2013",
+      "Quantity": 15,
+      "Unit_Price": 1276.425
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "هيونداي فيرنا   2003 ",
+      "Quantity": 15,
+      "Unit_Price": 1134.6
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "هيونداي فيرنا   2003 ",
+      "Quantity": 20,
+      "Unit_Price": 1560.075
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "رينو سانديرو هاتشباك  2008",
+      "Quantity": 10,
+      "Unit_Price": 1139.175
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "تويوتا كورولا   1991 KE100",
+      "Quantity": 3,
+      "Unit_Price": 1285.575
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "نيسان N16-B15  2000",
+      "Quantity": 25,
+      "Unit_Price": 1441.125
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "رينو لوجان   2005",
+      "Quantity": 15,
+      "Unit_Price": 1377.075
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "تويوتا كورولا  1995 KE110",
+      "Quantity": 5,
+      "Unit_Price": 1491.45
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "أوبل فيكترا   1988",
+      "Quantity": 5,
+      "Unit_Price": 1445.7
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "هيونداي أكسنت  2006 ",
+      "Quantity": 6,
+      "Unit_Price": 1143.75
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "هيونداي اكسنت 2011  RB",
+      "Quantity": 5,
+      "Unit_Price": 1331.325
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "بيجو 301   2013",
+      "Quantity": 25,
+      "Unit_Price": 1271.85
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "هيونداي إلنترا CN7 2021 ",
+      "Quantity": 10,
+      "Unit_Price": 1624.125
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "فيات سيينا   1996-",
+      "Quantity": 3,
+      "Unit_Price": 1258.125
+    },
+    {
+      "Invoice_No": "1",
+      "Item_Name": "أم جى 5  2019 MG5",
+      "Quantity": 15,
+      "Unit_Price": 1409.1
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "رينو كليو  1998",
+      "Quantity": 5,
+      "Unit_Price": 1282.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "هيونداي فيرنا   2003 ",
+      "Quantity": 5,
+      "Unit_Price": 1178
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "كيا كارينز 2006",
+      "Quantity": 10,
+      "Unit_Price": 1567.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "كيا سيراتو  2009",
+      "Quantity": 5,
+      "Unit_Price": 1548.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "رينو لوجان   2005",
+      "Quantity": 10,
+      "Unit_Price": 1429.75
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "رينو لوجان 2013",
+      "Quantity": 10,
+      "Unit_Price": 1325.25
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "هيونداي إلنترا AD  2016",
+      "Quantity": 5,
+      "Unit_Price": 1553.25
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "مرسيدس سي كلاس    2007 W204",
+      "Quantity": 3,
+      "Unit_Price": 2018.75
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "بي إم دبليو 3 E46  1999",
+      "Quantity": 5,
+      "Unit_Price": 1643.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "رينو سانديرو هاتشباك  2008",
+      "Quantity": 10,
+      "Unit_Price": 1182.75
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "هيونداي إلنترا HD   2006",
+      "Quantity": 5,
+      "Unit_Price": 1358.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "تويوتا ياريس XP90   2006",
+      "Quantity": 7,
+      "Unit_Price": 1358.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "رينو ميجان     2016",
+      "Quantity": 2,
+      "Unit_Price": 1615
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "شيفروليه أفيو  2005",
+      "Quantity": 7,
+      "Unit_Price": 1282.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "نيسان ماكسيما   1994",
+      "Quantity": 3,
+      "Unit_Price": 1615
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "شيفروليه أوبترا   2003",
+      "Quantity": 10,
+      "Unit_Price": 1330
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "تويوتا ايكو     1999",
+      "Quantity": 2,
+      "Unit_Price": 1520
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "هيونداي اكسنت 2011  RB",
+      "Quantity": 5,
+      "Unit_Price": 1382.25
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "نيسان N16-B15  2000",
+      "Quantity": 10,
+      "Unit_Price": 1496.25
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "فورد فوكس  2011-",
+      "Quantity": 2,
+      "Unit_Price": 2151.75
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "فورد فوكس  2011-",
+      "Quantity": 2,
+      "Unit_Price": 1686.25
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "شيفروليه أفيو  2003",
+      "Quantity": 3,
+      "Unit_Price": 1520
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "كيا ريو هاتشباك 2005",
+      "Quantity": 2,
+      "Unit_Price": 1482
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "هيونداي توسان  2016",
+      "Quantity": 3,
+      "Unit_Price": 2375
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "كيا بيكانتو هاتشباك 2010",
+      "Quantity": 5,
+      "Unit_Price": 1330
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "تويوتا كورولا  2014 KE160",
+      "Quantity": 5,
+      "Unit_Price": 1738.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "هيونداي إلنترا HD   2006",
+      "Quantity": 5,
+      "Unit_Price": 1838.25
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "سكودا أوكتافيا  2004",
+      "Quantity": 10,
+      "Unit_Price": 1553.25
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "تويوتا كورولا  (2014-) KE160",
+      "Quantity": 2,
+      "Unit_Price": 237.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "تويوتا كورولا  (2014-) KE160",
+      "Quantity": 2,
+      "Unit_Price": 332.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "هيونداي إلنترا AD  2016",
+      "Quantity": 5,
+      "Unit_Price": 285
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "هيونداي إلنترا AD  2016",
+      "Quantity": 3,
+      "Unit_Price": 332.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "جيلي إمجراند   2009",
+      "Quantity": 3,
+      "Unit_Price": 332.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "ميتسوبيشي لانسر   2007",
+      "Quantity": 3,
+      "Unit_Price": 237.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "ميتسوبيشي لانسر   2007",
+      "Quantity": 3,
+      "Unit_Price": 332.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "تويوتا كورولا  (2018-) KE210",
+      "Quantity": 3,
+      "Unit_Price": 332.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "تويوتا كورولا  (2018-) KE210",
+      "Quantity": 3,
+      "Unit_Price": 332.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "كيا كارينز  2006",
+      "Quantity": 2,
+      "Unit_Price": 237.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "كيا كارينز  2006",
+      "Quantity": 2,
+      "Unit_Price": 237.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "تويوتا كورولا  (2018-) KE210",
+      "Quantity": 3,
+      "Unit_Price": 332.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "تويوتا كورولا  (2018-) KE210",
+      "Quantity": 3,
+      "Unit_Price": 332.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "ميتسوبيشي لانسر   2007",
+      "Quantity": 3,
+      "Unit_Price": 237.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "ميتسوبيشي لانسر   2007",
+      "Quantity": 3,
+      "Unit_Price": 332.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "تويوتا كورولا  (2014-) KE160",
+      "Quantity": 2,
+      "Unit_Price": 285
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "تويوتا كورولا  (2014-) KE160",
+      "Quantity": 2,
+      "Unit_Price": 332.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "جيلي إمجراند   2009",
+      "Quantity": 3,
+      "Unit_Price": 332.5
+    },
+    {
+      "Invoice_No": "2",
+      "Item_Name": "هيونداي إلنترا AD  2016",
+      "Quantity": 5,
+      "Unit_Price": 285
+    },
+    {
+      "Invoice_No": "3",
+      "Item_Name": "نيسان N16-B15  2000",
+      "Quantity": 4,
+      "Unit_Price": 1496.25
+    },
+    {
+      "Invoice_No": "4",
+      "Item_Name": "ميتسوبيشي لانسر   2007",
+      "Quantity": 2,
+      "Unit_Price": 1472
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "شيفروليه أفيو  2005",
+      "Quantity": 2,
+      "Unit_Price": 1334
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "شيفروليه أفيو  2006",
+      "Quantity": 2,
+      "Unit_Price": 1702
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "كيا ريو  2001",
+      "Quantity": 2,
+      "Unit_Price": 1472
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "كيا بيكانتو هاتشباك 2010",
+      "Quantity": 2,
+      "Unit_Price": 1380
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "ميتسوبيشي لانسر  2000 JT41",
+      "Quantity": 5,
+      "Unit_Price": 1380
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "رينو 19 1995",
+      "Quantity": 2,
+      "Unit_Price": 1334
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "رينو لوجان   2005",
+      "Quantity": 2,
+      "Unit_Price": 1403
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "رينو لوجان 2013",
+      "Quantity": 2,
+      "Unit_Price": 1315.6000000000001
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "رينو ميجان     2016",
+      "Quantity": 2,
+      "Unit_Price": 1564
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "سكودا أوكتافيا  2004",
+      "Quantity": 2,
+      "Unit_Price": 1541
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "تويوتا ايكو     1999",
+      "Quantity": 2,
+      "Unit_Price": 1472
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "جيلي إمجراند   2009",
+      "Quantity": 3,
+      "Unit_Price": 322
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "جيلي إمجراند   2009",
+      "Quantity": 3,
+      "Unit_Price": 322
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "هيونداي  فيرنا    2006",
+      "Quantity": 3,
+      "Unit_Price": 230
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "هيونداي  فيرنا    2006",
+      "Quantity": 3,
+      "Unit_Price": 322
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "هيونداي  فيرنا    2006",
+      "Quantity": 3,
+      "Unit_Price": 230
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "هيونداي  فيرنا    2006",
+      "Quantity": 3,
+      "Unit_Price": 322
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "هيونداي إلنترا AD  2016",
+      "Quantity": 3,
+      "Unit_Price": 276
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "هيونداي إلنترا AD  2016",
+      "Quantity": 3,
+      "Unit_Price": 322
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "هيونداي إلنترا AD  2016",
+      "Quantity": 3,
+      "Unit_Price": 276
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "هيونداي إلنترا AD  2016",
+      "Quantity": 3,
+      "Unit_Price": 322
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "كيا كارينز  2006",
+      "Quantity": 3,
+      "Unit_Price": 230
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "كيا كارينز  2006",
+      "Quantity": 3,
+      "Unit_Price": 230
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "كيا سيراتو  2012 K3",
+      "Quantity": 3,
+      "Unit_Price": 276
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "كيا سيراتو  2012 K3",
+      "Quantity": 3,
+      "Unit_Price": 276
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "ميتسوبيشي لانسر  2000  JT41",
+      "Quantity": 3,
+      "Unit_Price": 230
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "ميتسوبيشي لانسر  2000  JT41",
+      "Quantity": 3,
+      "Unit_Price": 230
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "ميتسوبيشي لانسر   2007",
+      "Quantity": 3,
+      "Unit_Price": 230
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "ميتسوبيشي لانسر   2007",
+      "Quantity": 3,
+      "Unit_Price": 322
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "ميتسوبيشي لانسر   2007",
+      "Quantity": 3,
+      "Unit_Price": 230
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "ميتسوبيشي لانسر   2007",
+      "Quantity": 3,
+      "Unit_Price": 322
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "تويوتا كورولا   2000 k120",
+      "Quantity": 3,
+      "Unit_Price": 230
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "تويوتا كورولا   2000 k120",
+      "Quantity": 3,
+      "Unit_Price": 230
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "تويوتا كورولا   2007 KE140",
+      "Quantity": 3,
+      "Unit_Price": 230
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "تويوتا كورولا   2007 KE140",
+      "Quantity": 3,
+      "Unit_Price": 230
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "تويوتا كورولا  (2014-) KE160",
+      "Quantity": 3,
+      "Unit_Price": 230
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "تويوتا كورولا  (2014-) KE160",
+      "Quantity": 3,
+      "Unit_Price": 322
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "تويوتا كورولا  (2014-) KE160",
+      "Quantity": 3,
+      "Unit_Price": 230
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "تويوتا كورولا  (2014-) KE160",
+      "Quantity": 3,
+      "Unit_Price": 322
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "تويوتا كورولا  (2018-) KE210",
+      "Quantity": 3,
+      "Unit_Price": 230
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "تويوتا كورولا  (2018-) KE210",
+      "Quantity": 3,
+      "Unit_Price": 322
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "تويوتا كورولا  (2018-) KE210",
+      "Quantity": 3,
+      "Unit_Price": 230
+    },
+    {
+      "Invoice_No": "5",
+      "Item_Name": "تويوتا كورولا  (2018-) KE210",
+      "Quantity": 3,
+      "Unit_Price": 322
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "شيفروليه أوبترا   2003",
+      "Quantity": 10,
+      "Unit_Price": 1334
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "نيسان N16-B15  2000",
+      "Quantity": 5,
+      "Unit_Price": 1518
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "فيات تيبو   2016-",
+      "Quantity": 3,
+      "Unit_Price": 1472
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "فيات تيبو   2016-",
+      "Quantity": 2,
+      "Unit_Price": 1932
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "هيونداي فيرنا   2003 ",
+      "Quantity": 10,
+      "Unit_Price": 1242
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "هيونداي أكسنت  2006 ",
+      "Quantity": 4,
+      "Unit_Price": 1311
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "هيونداي إلنترا  2011 MD",
+      "Quantity": 6,
+      "Unit_Price": 1518
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "هيونداي ماتريكس هاتشباك 2001",
+      "Quantity": 5,
+      "Unit_Price": 1334
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "هيونداي ماتريكس هاتشباك 2002",
+      "Quantity": 5,
+      "Unit_Price": 1334
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "هيونداي كريتا  2015  IX25",
+      "Quantity": 2,
+      "Unit_Price": 1610
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "كيا كارينز 2006",
+      "Quantity": 15,
+      "Unit_Price": 1564
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "كيا سيراتو  2009",
+      "Quantity": 6,
+      "Unit_Price": 1499.6000000000001
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "لادا جرانتا 2016",
+      "Quantity": 2,
+      "Unit_Price": 1449
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "أم جى 5  2019 MG5",
+      "Quantity": 2,
+      "Unit_Price": 1472
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "ميتسوبيشي لانسر  2000 JT41",
+      "Quantity": 15,
+      "Unit_Price": 1380
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "أوبل فيكترا   1988",
+      "Quantity": 2,
+      "Unit_Price": 1453.6000000000001
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "بيجو 301   2013",
+      "Quantity": 2,
+      "Unit_Price": 1426
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "سكودا أوكتافيا  2004",
+      "Quantity": 5,
+      "Unit_Price": 1541
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "تويوتا كورولا   1991 KE100",
+      "Quantity": 6,
+      "Unit_Price": 1292.6000000000001
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "تويوتا كورولا  2000 k120",
+      "Quantity": 10,
+      "Unit_Price": 1582.4
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "تويوتا كورولا  2000 k120",
+      "Quantity": 5,
+      "Unit_Price": 1490.4
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "تويوتا كورولا  2014 KE160",
+      "Quantity": 2,
+      "Unit_Price": 2116
+    },
+    {
+      "Invoice_No": "6",
+      "Item_Name": "تويوتا ياريس XP90   2006",
+      "Quantity": 1,
+      "Unit_Price": 1315.6000000000001
+    },
+    {
+      "Invoice_No": "7",
+      "Item_Name": "هيونداي إلنترا HD   2006",
+      "Quantity": 1,
+      "Unit_Price": 1472
+    },
+    {
+      "Invoice_No": "8",
+      "Item_Name": "رينو لوجان 2013",
+      "Quantity": 4,
+      "Unit_Price": 1520
+    },
+    {
+      "Invoice_No": "8",
+      "Item_Name": "هيونداي إلنترا  2011 MD",
+      "Quantity": 1,
+      "Unit_Price": 1567.5
+    },
+    {
+      "Invoice_No": "8",
+      "Item_Name": "هيونداي إلنترا  2001",
+      "Quantity": 1,
+      "Unit_Price": 1472.5
+    },
+    {
+      "Invoice_No": "8",
+      "Item_Name": "شيفروليه أوبترا   2003",
+      "Quantity": 1,
+      "Unit_Price": 1377.5
+    },
+    {
+      "Invoice_No": "8",
+      "Item_Name": "كيا ريو  2005",
+      "Quantity": 1,
+      "Unit_Price": 1353.75
+    },
+    {
+      "Invoice_No": "8",
+      "Item_Name": "هيونداي أكسنت  2006 ",
+      "Quantity": 1,
+      "Unit_Price": 1520
+    },
+    {
+      "Invoice_No": "8",
+      "Item_Name": "تويوتا كورولا  2000 k120",
+      "Quantity": 1,
+      "Unit_Price": 1634
+    },
+    {
+      "Invoice_No": "8",
+      "Item_Name": "لادا جرانتا 2016",
+      "Quantity": 1,
+      "Unit_Price": 1496.25
+    },
+    {
+      "Invoice_No": "9",
+      "Item_Name": "رينو لوجان 2013",
+      "Quantity": 3,
+      "Unit_Price": 1520
+    }
+  ],
+  "stock": [
+    {
+      "Item_Code": "BM009BT2",
+      "Item_Name": "بي إم دبليو 3 E36  1990",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 14,
+      "Issued": 0,
+      "Closing_Balance": 14,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "BM011BT2",
+      "Item_Name": "بي إم دبليو 5 E39  1995",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 13,
+      "Issued": 0,
+      "Closing_Balance": 13,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "BM021BT2",
+      "Item_Name": "بي إم دبليو 3 E46  1999",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 7,
+      "Issued": 5,
+      "Closing_Balance": 2,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "BM088BT2",
+      "Item_Name": "بي إم دبليو 3 F30  2012",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 12,
+      "Issued": 0,
+      "Closing_Balance": 12,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "CH031BT2",
+      "Item_Name": "شيفروليه أوبترا   2003",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 52,
+      "Issued": 21,
+      "Closing_Balance": 31,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "CH062BT2",
+      "Item_Name": "شيفروليه أفيو  2003",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 13,
+      "Issued": 13,
+      "Closing_Balance": 0,
+      "Notes": "يوجد عدد 4 قطع بالمخزن سيتم ارسالهم الى العميل احمد مجاهد"
+    },
+    {
+      "Item_Code": "CH065BT2",
+      "Item_Name": "شيفروليه أفيو  2005",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 53,
+      "Issued": 14,
+      "Closing_Balance": 39,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "CH065BT3",
+      "Item_Name": "شيفروليه أفيو  2006",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 120,
+      "Issued": 17,
+      "Closing_Balance": 103,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "CR035BTT2",
+      "Item_Name": "شرى A113",
+      "Color": "أخضر",
+      "Supplier": "AMAN",
+      "Opening_Balance": 55,
+      "Issued": 0,
+      "Closing_Balance": 55,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "DA024BT2",
+      "Item_Name": "نيسان N16-B15  2000",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 53,
+      "Issued": 44,
+      "Closing_Balance": 9,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "DA035BT2",
+      "Item_Name": "نيسان ماكسيما   1994",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 10,
+      "Issued": 3,
+      "Closing_Balance": 7,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "FI049BT2",
+      "Item_Name": "فيات سيينا   1996-",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 25,
+      "Issued": 3,
+      "Closing_Balance": 22,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "FI070BT2",
+      "Item_Name": "فيات تيبو   2016-",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 20,
+      "Issued": 3,
+      "Closing_Balance": 17,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "FI070BT3",
+      "Item_Name": "فيات تيبو   2016-",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 21,
+      "Issued": 2,
+      "Closing_Balance": 19,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY077BTT2",
+      "Item_Name": "هيونداي إلنترا AD  2016",
+      "Color": "أخضر",
+      "Supplier": "AMAN",
+      "Opening_Balance": 56,
+      "Issued": 0,
+      "Closing_Balance": 56,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "FO090BT2",
+      "Item_Name": "فورد فوكس  2011-",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 11,
+      "Issued": 2,
+      "Closing_Balance": 9,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "FO090BT3",
+      "Item_Name": "فورد فوكس  2011-",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 12,
+      "Issued": 2,
+      "Closing_Balance": 10,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY035BT2",
+      "Item_Name": "هيونداي فيرنا   2003 ",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 124,
+      "Issued": 30,
+      "Closing_Balance": 94,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY035BT3",
+      "Item_Name": "هيونداي فيرنا   2003 ",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 119,
+      "Issued": 20,
+      "Closing_Balance": 99,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY041BT1",
+      "Item_Name": "هيونداي أكسنت  2006 ",
+      "Color": "ابيض",
+      "Supplier": "XYG",
+      "Opening_Balance": 32,
+      "Issued": 11,
+      "Closing_Balance": 21,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY045BT2",
+      "Item_Name": "هيونداي إلنترا  2001",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 51,
+      "Issued": 1,
+      "Closing_Balance": 50,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY047BT2",
+      "Item_Name": "هيونداي إلنترا HD   2006",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 100,
+      "Issued": 6,
+      "Closing_Balance": 94,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY047BT3",
+      "Item_Name": "هيونداي إلنترا HD   2006",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 51,
+      "Issued": 5,
+      "Closing_Balance": 46,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY120BT2",
+      "Item_Name": "هيونداي كريتا  2015  IX25",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 56,
+      "Issued": 2,
+      "Closing_Balance": 54,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY049BT2",
+      "Item_Name": "هيونداي i30 هاتشباك 2007",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 10,
+      "Issued": 0,
+      "Closing_Balance": 10,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY053BT3",
+      "Item_Name": "هيونداي توسان   2010  IX35",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 23,
+      "Issued": 0,
+      "Closing_Balance": 23,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY053BT38",
+      "Item_Name": "هيونداي توسان   2010  IX35",
+      "Color": "زتونى",
+      "Supplier": "XYG",
+      "Opening_Balance": 10,
+      "Issued": 0,
+      "Closing_Balance": 10,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY055BT2",
+      "Item_Name": "هيونداي اكسنت 2011  RB",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 53,
+      "Issued": 10,
+      "Closing_Balance": 43,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY056BT2",
+      "Item_Name": "هيونداي إلنترا  2011 MD",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 112,
+      "Issued": 7,
+      "Closing_Balance": 105,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY075BT38",
+      "Item_Name": "هيونداي توسان  2016",
+      "Color": "زتونى",
+      "Supplier": "XYG",
+      "Opening_Balance": 34,
+      "Issued": 3,
+      "Closing_Balance": 31,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY077BT2",
+      "Item_Name": "هيونداي إلنترا AD  2016",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 32,
+      "Issued": 5,
+      "Closing_Balance": 27,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY079BT2",
+      "Item_Name": "هيونداي إلنترا CN7 2021 ",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 34,
+      "Issued": 10,
+      "Closing_Balance": 24,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY079BTT2",
+      "Item_Name": "هيونداي إلنترا CN7 2021 ",
+      "Color": "أخضر",
+      "Supplier": "AMAN",
+      "Opening_Balance": 57,
+      "Issued": 0,
+      "Closing_Balance": 57,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY096B/T2",
+      "Item_Name": "هيونداي ماتريكس هاتشباك 2001",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 11,
+      "Issued": 5,
+      "Closing_Balance": 6,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY096BT2",
+      "Item_Name": "هيونداي ماتريكس هاتشباك 2002",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 49,
+      "Issued": 5,
+      "Closing_Balance": 44,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY125BT2",
+      "Item_Name": "هيونداي كريتا  (2020-) IX25",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 15,
+      "Issued": 0,
+      "Closing_Balance": 15,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "KA012BT2",
+      "Item_Name": "كيا  شوما /سيفيا   1998",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 53,
+      "Issued": 0,
+      "Closing_Balance": 53,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "KA018BT2",
+      "Item_Name": "كيا ريو  2001",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 31,
+      "Issued": 2,
+      "Closing_Balance": 29,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "KA021B/T2",
+      "Item_Name": "كيا ريو هاتشباك 2005",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 11,
+      "Issued": 2,
+      "Closing_Balance": 9,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "KA021BT2",
+      "Item_Name": "كيا ريو  2005",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 10,
+      "Issued": 1,
+      "Closing_Balance": 9,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "KA027BT3",
+      "Item_Name": "كيا ريو  2011",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 23,
+      "Issued": 0,
+      "Closing_Balance": 23,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "KA027BT2",
+      "Item_Name": "كيا ريو  2011",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 13,
+      "Issued": 0,
+      "Closing_Balance": 13,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "KA028BT2",
+      "Item_Name": "كيا ريو هاتشباك2011",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 22,
+      "Issued": 0,
+      "Closing_Balance": 22,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "KA058BT2",
+      "Item_Name": "كيا بيكانتو هاتشباك 2010",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 57,
+      "Issued": 7,
+      "Closing_Balance": 50,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "KA091BT3",
+      "Item_Name": "كيا كارينز 2006",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 57,
+      "Issued": 25,
+      "Closing_Balance": 32,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "KA093BT2",
+      "Item_Name": "كيا سيراتو  2009",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 46,
+      "Issued": 11,
+      "Closing_Balance": 35,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "KA095BT2",
+      "Item_Name": "كيا سيراتو  2003",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 13,
+      "Issued": 0,
+      "Closing_Balance": 13,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "KA097BT2",
+      "Item_Name": "كيا سيراتو 2012  K3",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 52,
+      "Issued": 0,
+      "Closing_Balance": 52,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "KA097BT3",
+      "Item_Name": "كيا سيراتو 2012  K3",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 10,
+      "Issued": 0,
+      "Closing_Balance": 10,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "LA020BTT2",
+      "Item_Name": "لادا جرانتا 2016",
+      "Color": "أخضر",
+      "Supplier": "AMAN",
+      "Opening_Balance": 19,
+      "Issued": 3,
+      "Closing_Balance": 16,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MG015BT1",
+      "Item_Name": "أم جى 5  2019 MG5",
+      "Color": "ابيض",
+      "Supplier": "XYG",
+      "Opening_Balance": 53,
+      "Issued": 17,
+      "Closing_Balance": 36,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MG015BTT1",
+      "Item_Name": "أم جى 5  2019 MG5",
+      "Color": "أبيض",
+      "Supplier": "AMAN",
+      "Opening_Balance": 38,
+      "Issued": 0,
+      "Closing_Balance": 38,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MG020BT1",
+      "Item_Name": "أم جى   MG RX5  2016",
+      "Color": "ابيض",
+      "Supplier": "XYG",
+      "Opening_Balance": 10,
+      "Issued": 0,
+      "Closing_Balance": 10,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MG020BT3",
+      "Item_Name": "أم جى   MG RX5  2016",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 11,
+      "Issued": 0,
+      "Closing_Balance": 11,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MG025BT1",
+      "Item_Name": "إم جي 6  2017",
+      "Color": "ابيض",
+      "Supplier": "XYG",
+      "Opening_Balance": 24,
+      "Issued": 10,
+      "Closing_Balance": 14,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MG030BT1",
+      "Item_Name": "إم جي HS 2018",
+      "Color": "ابيض",
+      "Supplier": "XYG",
+      "Opening_Balance": 10,
+      "Issued": 0,
+      "Closing_Balance": 10,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MG030BT3",
+      "Item_Name": "إم جي HS 2018",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 10,
+      "Issued": 0,
+      "Closing_Balance": 10,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MR016BT2",
+      "Item_Name": "مرسيدس  190E  1983 W201",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 23,
+      "Issued": 0,
+      "Closing_Balance": 23,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MR026BT2",
+      "Item_Name": "مرسيدس إي كلاس  1995  W210",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 11,
+      "Issued": 5,
+      "Closing_Balance": 6,
+      "Notes": "تم خصم عدد 5 قطعه من الرصيد كسر"
+    },
+    {
+      "Item_Code": "MR044BT2",
+      "Item_Name": "مرسيدس سي كلاس    2007 W204",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 23,
+      "Issued": 3,
+      "Closing_Balance": 20,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MR045BT3",
+      "Item_Name": "مرسيدس   إي كلاس  2002 W211",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 10,
+      "Issued": 0,
+      "Closing_Balance": 10,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MT035BTT2",
+      "Item_Name": "ميتسوبيشي لانسر  1997",
+      "Color": "أخضر",
+      "Supplier": "AMAN",
+      "Opening_Balance": 51,
+      "Issued": 0,
+      "Closing_Balance": 51,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MT038BT2",
+      "Item_Name": "ميتسوبيشي لانسر  2000 JT41",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 112,
+      "Issued": 20,
+      "Closing_Balance": 92,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MT041BT2",
+      "Item_Name": "ميتسوبيشي لانسر   2007",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 102,
+      "Issued": 11,
+      "Closing_Balance": 91,
+      "Notes": "تم خصم عدد 9 قطعه من الرصيد كسر"
+    },
+    {
+      "Item_Code": "MT041BT3",
+      "Item_Name": "ميتسوبيشي لانسر   2007",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 52,
+      "Issued": 0,
+      "Closing_Balance": 52,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MT095BT2",
+      "Item_Name": "ميتسوبيشي إكسباندر MPV 2022",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 11,
+      "Issued": 0,
+      "Closing_Balance": 11,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MT095BT3",
+      "Item_Name": "ميتسوبيشي إكسباندر MPV 2022",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 24,
+      "Issued": 0,
+      "Closing_Balance": 24,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "OP031BT2",
+      "Item_Name": "أوبل فيكترا   1988",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 23,
+      "Issued": 7,
+      "Closing_Balance": 16,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "OP060BT2",
+      "Item_Name": "أوبل فيكترا    2002",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 22,
+      "Issued": 0,
+      "Closing_Balance": 22,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "PG009BT2",
+      "Item_Name": "بيجو 405   1987",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 53,
+      "Issued": 0,
+      "Closing_Balance": 53,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "PG042BT2",
+      "Item_Name": "بيجو 301   2013",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 50,
+      "Issued": 27,
+      "Closing_Balance": 23,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "PG095BT3",
+      "Item_Name": "بيجو 508 هاتشباك  2018",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 11,
+      "Issued": 0,
+      "Closing_Balance": 11,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "RE013BT2",
+      "Item_Name": "رينو 19 1995",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 13,
+      "Issued": 2,
+      "Closing_Balance": 11,
+      "Notes": "يوجد عدد 4 قطع لدى العميل احمد مجاهد سيتم ارتجاعهم"
+    },
+    {
+      "Item_Code": "RE018BT2",
+      "Item_Name": "رينو كليو  1998",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 51,
+      "Issued": 5,
+      "Closing_Balance": 46,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "RE045BT2",
+      "Item_Name": "رينو لوجان   2005",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 75,
+      "Issued": 27,
+      "Closing_Balance": 48,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "RE047BT2",
+      "Item_Name": "رينو سانديرو هاتشباك  2008",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 32,
+      "Issued": 20,
+      "Closing_Balance": 12,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "RE067BT2",
+      "Item_Name": "رينو فلوينس  2010 SAMSUNG SM3",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 50,
+      "Issued": 0,
+      "Closing_Balance": 50,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "RE075BT2",
+      "Item_Name": "رينو لوجان 2013",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 58,
+      "Issued": 32,
+      "Closing_Balance": 26,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "RE075BTT2",
+      "Item_Name": "رينو لوجان 2013",
+      "Color": "أخضر",
+      "Supplier": "AMAN",
+      "Opening_Balance": 26,
+      "Issued": 2,
+      "Closing_Balance": 24,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "RE065BT2",
+      "Item_Name": "رينو ميجان     2016",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 11,
+      "Issued": 4,
+      "Closing_Balance": 7,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "RE065BT38",
+      "Item_Name": "رينو ميجان     2016",
+      "Color": "زتونى",
+      "Supplier": "XYG",
+      "Opening_Balance": 28,
+      "Issued": 0,
+      "Closing_Balance": 28,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "SK025BT38",
+      "Item_Name": "سكودا كودياك  20116",
+      "Color": "زتونى",
+      "Supplier": "XYG",
+      "Opening_Balance": 23,
+      "Issued": 0,
+      "Closing_Balance": 23,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "SK030BT2",
+      "Item_Name": "سكودا أوكتافيا  2004",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 48,
+      "Issued": 17,
+      "Closing_Balance": 31,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "SK050BT38",
+      "Item_Name": "سكودا أوكتافيا    2020",
+      "Color": "زتونى",
+      "Supplier": "XYG",
+      "Opening_Balance": 21,
+      "Issued": 0,
+      "Closing_Balance": 21,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "SK050B/T38",
+      "Item_Name": "سكودا أوكتافيا    2020",
+      "Color": "زتونى",
+      "Supplier": "XYG",
+      "Opening_Balance": 5,
+      "Issued": 0,
+      "Closing_Balance": 5,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "SZ090BT2",
+      "Item_Name": "سوزوكي إسبريسو هاتشباك  2020",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 16,
+      "Issued": 0,
+      "Closing_Balance": 16,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "SZ095BT2",
+      "Item_Name": "سوزوكي ديزاير   2017",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 40,
+      "Issued": 0,
+      "Closing_Balance": 40,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO016BT2",
+      "Item_Name": "تويوتا كورولا   1991 KE100",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 35,
+      "Issued": 9,
+      "Closing_Balance": 26,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO020BT2",
+      "Item_Name": "تويوتا كورولا  1995 KE110",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 24,
+      "Issued": 5,
+      "Closing_Balance": 19,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO052BT2",
+      "Item_Name": "تويوتا كورولا  2000 k120",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 51,
+      "Issued": 38,
+      "Closing_Balance": 13,
+      "Notes": "تم خصم عدد 27 قطعه من الرصيد كسر"
+    },
+    {
+      "Item_Code": "TO052BTT2",
+      "Item_Name": "تويوتا كورولا  2000 k120",
+      "Color": "أخضر",
+      "Supplier": "AMAN",
+      "Opening_Balance": 43,
+      "Issued": 5,
+      "Closing_Balance": 38,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO061BT2",
+      "Item_Name": "تويوتا كورولا  2014 KE160",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 54,
+      "Issued": 5,
+      "Closing_Balance": 49,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO061BT3",
+      "Item_Name": "تويوتا كورولا  2014 KE160",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 23,
+      "Issued": 2,
+      "Closing_Balance": 21,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO107BT2",
+      "Item_Name": "تويوتا ايكو     1999",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 21,
+      "Issued": 4,
+      "Closing_Balance": 17,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO109BT2",
+      "Item_Name": "تويوتا كورولا   2018 KE210",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 53,
+      "Issued": 0,
+      "Closing_Balance": 53,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO109BT3",
+      "Item_Name": "تويوتا كورولا   2018 KE210",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 49,
+      "Issued": 0,
+      "Closing_Balance": 49,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO116BT3",
+      "Item_Name": "تويوتا CHR  2016",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 12,
+      "Issued": 0,
+      "Closing_Balance": 12,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO125BT2",
+      "Item_Name": "تويوتا ياريس XP90   2006",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 36,
+      "Issued": 8,
+      "Closing_Balance": 28,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO128BT2",
+      "Item_Name": "تويوتا ياريس  2013",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 23,
+      "Issued": 0,
+      "Closing_Balance": 23,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO131BT3",
+      "Item_Name": "تويوتا فورتشنر  2015",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 27,
+      "Issued": 0,
+      "Closing_Balance": 27,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO155BT2",
+      "Item_Name": "تويوتا راش / تاريوس    2018",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 26,
+      "Issued": 0,
+      "Closing_Balance": 26,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO185BT2",
+      "Item_Name": "تويوتا أفانزا MPV  2004",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 31,
+      "Issued": 10,
+      "Closing_Balance": 21,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO515BT2",
+      "Item_Name": "تويوتا كوستر  2017",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 10,
+      "Issued": 0,
+      "Closing_Balance": 10,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "GEL030VL3",
+      "Item_Name": "جيلي إمجراند   2009",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 102,
+      "Issued": 6,
+      "Closing_Balance": 96,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "GEL030VR3",
+      "Item_Name": "جيلي إمجراند   2009",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 93,
+      "Issued": 6,
+      "Closing_Balance": 87,
+      "Notes": "تعديل 9-"
+    },
+    {
+      "Item_Code": "HY035VL2",
+      "Item_Name": "هيونداي  فيرنا    2006",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 101,
+      "Issued": 3,
+      "Closing_Balance": 98,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY035VL3",
+      "Item_Name": "هيونداي  فيرنا    2006",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 52,
+      "Issued": 3,
+      "Closing_Balance": 49,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY035VR2",
+      "Item_Name": "هيونداي  فيرنا    2006",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 102,
+      "Issued": 3,
+      "Closing_Balance": 99,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY035VR3",
+      "Item_Name": "هيونداي  فيرنا    2006",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 52,
+      "Issued": 3,
+      "Closing_Balance": 49,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY077VL2",
+      "Item_Name": "هيونداي إلنترا AD  2016",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 11,
+      "Issued": 8,
+      "Closing_Balance": 3,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY077VL3",
+      "Item_Name": "هيونداي إلنترا AD  2016",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 11,
+      "Issued": 3,
+      "Closing_Balance": 8,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY077VR2",
+      "Item_Name": "هيونداي إلنترا AD  2016",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 11,
+      "Issued": 8,
+      "Closing_Balance": 3,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "HY077VR3",
+      "Item_Name": "هيونداي إلنترا AD  2016",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 11,
+      "Issued": 6,
+      "Closing_Balance": 5,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "KA091VL2",
+      "Item_Name": "كيا كارينز  2006",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 11,
+      "Issued": 5,
+      "Closing_Balance": 6,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "KA091VR2",
+      "Item_Name": "كيا كارينز  2006",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 11,
+      "Issued": 5,
+      "Closing_Balance": 6,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "KA097VL2",
+      "Item_Name": "كيا سيراتو  2012 K3",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 11,
+      "Issued": 3,
+      "Closing_Balance": 8,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "KA097VR2",
+      "Item_Name": "كيا سيراتو  2012 K3",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 11,
+      "Issued": 3,
+      "Closing_Balance": 8,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MT038VL2",
+      "Item_Name": "ميتسوبيشي لانسر  2000  JT41",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 51,
+      "Issued": 3,
+      "Closing_Balance": 48,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MT038VR2",
+      "Item_Name": "ميتسوبيشي لانسر  2000  JT41",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 51,
+      "Issued": 3,
+      "Closing_Balance": 48,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MT041VL2",
+      "Item_Name": "ميتسوبيشي لانسر   2007",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 52,
+      "Issued": 6,
+      "Closing_Balance": 46,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MT041VL3",
+      "Item_Name": "ميتسوبيشي لانسر   2007",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 52,
+      "Issued": 6,
+      "Closing_Balance": 46,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MT041VR2",
+      "Item_Name": "ميتسوبيشي لانسر   2007",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 52,
+      "Issued": 6,
+      "Closing_Balance": 46,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "MT041VR3",
+      "Item_Name": "ميتسوبيشي لانسر   2007",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 61,
+      "Issued": 6,
+      "Closing_Balance": 55,
+      "Notes": "تعديل 9+"
+    },
+    {
+      "Item_Code": "TO052VL2",
+      "Item_Name": "تويوتا كورولا   2000 k120",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 51,
+      "Issued": 3,
+      "Closing_Balance": 48,
+      "Notes": "تعديل 1-"
+    },
+    {
+      "Item_Code": "TO052VR2",
+      "Item_Name": "تويوتا كورولا   2000 k120",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 51,
+      "Issued": 3,
+      "Closing_Balance": 48,
+      "Notes": "تعديل 1-"
+    },
+    {
+      "Item_Code": "TO058VL2",
+      "Item_Name": "تويوتا كورولا   2007 KE140",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 47,
+      "Issued": 3,
+      "Closing_Balance": 44,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO058VR2",
+      "Item_Name": "تويوتا كورولا   2007 KE140",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 46,
+      "Issued": 3,
+      "Closing_Balance": 43,
+      "Notes": "تعديل 1-"
+    },
+    {
+      "Item_Code": "TO061VL2",
+      "Item_Name": "تويوتا كورولا  (2014-) KE160",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 53,
+      "Issued": 5,
+      "Closing_Balance": 48,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO061VL3",
+      "Item_Name": "تويوتا كورولا  (2014-) KE160",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 21,
+      "Issued": 5,
+      "Closing_Balance": 16,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO061VR2",
+      "Item_Name": "تويوتا كورولا  (2014-) KE160",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 53,
+      "Issued": 5,
+      "Closing_Balance": 48,
+      "Notes": "تعديل 1-"
+    },
+    {
+      "Item_Code": "TO061VR3",
+      "Item_Name": "تويوتا كورولا  (2014-) KE160",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 21,
+      "Issued": 5,
+      "Closing_Balance": 16,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO109VL2",
+      "Item_Name": "تويوتا كورولا  (2018-) KE210",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 52,
+      "Issued": 6,
+      "Closing_Balance": 46,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO109VL3",
+      "Item_Name": "تويوتا كورولا  (2018-) KE210",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 53,
+      "Issued": 6,
+      "Closing_Balance": 47,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO109VR2",
+      "Item_Name": "تويوتا كورولا  (2018-) KE210",
+      "Color": "أخضر",
+      "Supplier": "XYG",
+      "Opening_Balance": 54,
+      "Issued": 6,
+      "Closing_Balance": 48,
+      "Notes": ""
+    },
+    {
+      "Item_Code": "TO109VR3",
+      "Item_Name": "تويوتا كورولا  (2018-) KE210",
+      "Color": "بريف سى",
+      "Supplier": "XYG",
+      "Opening_Balance": 54,
+      "Issued": 6,
+      "Closing_Balance": 48,
+      "Notes": ""
+    }
+  ]
+}
